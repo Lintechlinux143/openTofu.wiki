@@ -22,7 +22,7 @@ OpenTofu allows you to define, provision, and manage infrastructure across cloud
 - Download binaries: [https://opentofu.org/download](https://opentofu.org/download)
 - Or use your package manager:
 # For most Linux distributions
-curl -sSf https://get.opentofu.org/install |
+curl -sSf https://get.opentofu.org/install | sh
 
 # Mac (brew)
 brew install opentofu
